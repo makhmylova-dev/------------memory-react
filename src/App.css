@@ -1,0 +1,310 @@
+body{
+  margin: 0px;
+  padding: 0px;
+  width: 100%;
+  height: 100vh;
+  font-family: "Merriweather", serif;
+  background-image: url("fon.jpg");
+  background-size: cover;
+  font-family: "Merriweather", serif;
+  background-repeat: no-repeat;
+
+}
+#root{
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+#app{
+  max-width: 850px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 25px;
+  margin: 25px;
+  box-sizing: border-box;
+}
+.app_name h1{
+  font-size: 40px;
+  margin: 20px 0px 30px 0px;
+  font-weight: 700;
+
+}
+.app_time{
+  width: 100%;
+  display: flex;
+  height: 60px;
+  justify-content: left;
+  column-gap: 90px;
+  margin-bottom: 50px;
+}
+.time_part{
+  width: 150px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.time_part_circle{
+  width: 60px;
+  height: 60px;
+  border-radius: 150px;
+  box-shadow: 0px 0px 6px #27262677;
+  position: absolute;
+  background-color: #ffffff;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.time_part_info{
+  width: 100px;
+  height: 40px;
+  position: absolute;
+  box-shadow: 0px 0px 6px #27262677;
+  background-color: #ffffff;
+  border-radius: 20px;
+  z-index: 1;
+  padding-left: 70px;
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+  font-size: 20px;
+}
+.time_part_circle img{
+  width: 32px;
+  height: 32px;
+}
+.app_cards{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 25px;margin-bottom: 20px;
+}
+.card{
+  width: 130px;
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 0px 8px rgba(27, 27, 67, 0.308);
+  border-radius: 20px;
+  background-color: #fff;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: all 0.3s ease-in-out;
+}
+.card_front{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  backface-visibility: hidden;
+  transform: rotateY(0deg);
+}
+.card_back{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  backface-visibility: hidden;
+  transform: rotateY(180deg);
+
+}
+.card img{
+  height: 100%;
+  width: 100% ;
+}
+.card_back img{
+  width: 80%;
+  height: 80%;
+}
+.card:hover{
+  scale: 1.05;
+  cursor: pointer;
+}
+.card.flipped{
+  transform: rotateY(180deg);
+}
+.victory-container{
+  height: 100%;
+  width: 100%;
+  background-color: #00000066;
+  position: fixed;
+  z-index: 9996;
+  top: 0px;
+  left: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.victory-window {
+  max-width: 600px;
+  width: 100%;
+  height: fit-content;
+  background-color: #fff;
+  border-radius: 24px;
+  box-shadow: 0px 0px 20px rgba(55, 53, 53, 0.441);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 15px;
+  box-sizing: border-box;
+  position: relative;
+}
+.level{
+  width: 450px;
+  height: 300px;
+  position: absolute;
+  top: -175px;
+ 
+}
+.victory-window h3{
+  width: 100%;
+  font-size: 40px;
+  font-weight: 700;
+  margin-top: 90px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+.stars{
+  width: 90px;
+  height: 90px;
+  
+}
+.star-big{
+  width: 150px;
+  height: 150px;
+  position: relative;
+  bottom: 30px;
+}
+.masha{
+  width: 30%;
+  height: 40px;
+  position: absolute;
+  box-shadow: 0px 0px 6px #27262677;
+  background-color: #ffffff;
+  border-radius: 20px;
+  z-index: 1;
+  padding-left: 80px;
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+  font-size: 20px;
+}
+.result{
+  width: 100%;
+  display: flex;
+  height: fit-content;
+  justify-content: center;
+  align-items: center;
+  column-gap: 10px;
+  margin-bottom: 20px;
+}
+button{
+  width: 60px;
+  height: 60px;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: -30px;
+  z-index: 9999;
+  border: none;
+  cursor: pointer;
+  border-radius: 150px;
+  transition: all 0.2s ease-in-out;
+
+}
+button img{
+  width: 55px;
+  height: 55px;
+}
+button:hover{
+  scale: 1.05;
+  transform: rotate(180deg);
+}
+
+
+@media (max-width: 910px){
+  .app_name h1{
+    font-size: 30px;
+
+  }
+  .app_time{
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 80px;
+  }
+  .time_part{
+    width: 150px;
+  }
+  .app_cards{
+    grid-template-columns: repeat(3, 1fr);
+    
+  }
+  #root{
+    align-items: start;
+  }
+  .victory-container{
+    align-items: start;
+    padding-top: 150px;
+  }
+}
+
+@media (max-width: 510px){
+  .app_cards{
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .app_time{
+    margin-bottom: 180px;
+    row-gap: 20px;
+  }
+  .card{
+    width: 110px;
+    height: 110px;
+  }
+  .victory-window{
+    
+  }
+  .victory-container{
+    padding: 150px 24px 0px 24px ;
+    box-sizing: border-box;
+  }
+  .level{
+    width: 250px;
+    height: 180px;
+    position: absolute;
+    top: -90px;
+  }
+  .victory-window h3{
+    width: 100%;
+    font-size: 35px;
+    font-weight: 500;
+    margin-top: 70px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .stars{
+    width: 70px;
+    height: 70px;
+  }
+  .star-big{
+    width: 100px;
+    height: 100px;
+  }
+  .result{
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+}
